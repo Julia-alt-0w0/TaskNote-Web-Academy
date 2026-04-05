@@ -56,6 +56,9 @@ O design do projeto foi inspirado no Google Keep:
 - **Font Awesome** (ícones)
 
 ---
+## Visite agora o site: https://julia-alt-0w0.github.io/TaskNote-Web-Academy/
+
+---
 
 ## 📂 Estrutura de Arquivos
 
@@ -66,3 +69,5 @@ tasknote-academy/
 ├── style.css
 ├── script.js
 └── README.md
+
+
