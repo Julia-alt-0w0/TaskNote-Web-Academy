@@ -1,9 +1,9 @@
 
 <p align="center">
-<img width="600" height="600" alt="PROJETO - TASK NOTES ACADEMY (1)" src="https://github.com/user-attachments/assets/32ee430c-265d-439a-b049-f21aa910d721" />
+<img width="450" height="300" alt="PROJETO - TASK NOTES ACADEMY (1)" src="https://github.com/user-attachments/assets/32ee430c-265d-439a-b049-f21aa910d721" />
 </p>
 <p align="center">
-<img width="100" height="480" alt="image" src="https://github.com/user-attachments/assets/e5e7e7d2-364f-41b7-8d17-8db9d30cef68" />
+<img width="100" height="150" alt="image" src="https://github.com/user-attachments/assets/e5e7e7d2-364f-41b7-8d17-8db9d30cef68" />
 </p>
 
 # TaskNote Academy 📝✨
